@@ -1,0 +1,8 @@
+{
+  "name": "rehearse",
+  "version": "0.1.0",
+  "description": "Rehearse a decision before you commit: write your calls down first, then judge them as held, missed or waiting.",
+  "license": "MIT",
+  "homepage": "https://rehearsal-ai.studio/rehearse/",
+  "repository": "https://github.com/dsalazar-dev/rehearse"
+}

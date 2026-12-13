@@ -1,0 +1,13 @@
+{
+  "name": "rehearse-marketplace",
+  "owner": {
+    "name": "Rehearsal"
+  },
+  "plugins": [
+    {
+      "name": "rehearse",
+      "source": "./",
+      "description": "Rehearse a decision before you commit: write your calls down first, then judge them as held, missed or waiting."
+    }
+  ]
+}
